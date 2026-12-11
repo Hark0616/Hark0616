@@ -1,24 +1,31 @@
-<img src="https://github.com/Hark0616/Hark0616/blob/main/Images/fondo.png" width="1000" height="300">
+# Huber Iván Fuentes
 
+**IIoT, Industrial Protocols & Test Automation Engineer** · Embedded Systems (`STM32 C/C++`) & Industrial Automation (`PLC/SCADA`)
 
-### Hi! I'm Huber Fuentes <img src="https://github.com/Hark0616/Hark0616/blob/main/Images/Hi.gif" width="30" height="30">
+Mechatronics Engineer (`UTC-5` · US EST/CST overlap) building and validating the bridge between smart industrial devices and plant-floor control systems — from bare-metal firmware and fieldbus gateways to Python HIL test benches and PLC/SCADA architectures.
 
-Prepared to conceive, implement, operate and maintain products, processes and systems that integrate technologies such as mechanics, electronics and computer science.
+---
 
-# Core Qualifications
+## Featured Engineering Repositories
 
-<img src="https://img.shields.io/badge/-Python-brightgreen"> | <img src="https://img.shields.io/badge/-Pandas-blue"> | <img src="https://img.shields.io/badge/-MySQL-lightgrey"> 
+| Repository | Focus | Stack | CI |
+| :--- | :--- | :--- | :--- |
+| [**modbus-hil-actuator-bench**](https://github.com/Hark0616/modbus-hil-actuator-bench) | Automated Hardware-in-the-Loop (HIL) validation bench, register-map contracts, fault injection & JUnit/SQLite reporting | `Python`, `PyModbus`, `SQLite`, `RS-485/TCP`, `pytest` | [![CI](https://github.com/Hark0616/modbus-hil-actuator-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/Hark0616/modbus-hil-actuator-bench/actions/workflows/ci.yml) |
+| [**stm32-industrial-actuator-fw**](https://github.com/Hark0616/stm32-industrial-actuator-fw) | Deterministic C11 actuator firmware architecture (zero dynamic allocation): anti-windup PID, fault FSM, ISR ring buffer & Modbus RTU | `C11`, `STM32`, `ARM Cortex-M4`, `Modbus RTU`, `CRC-16` | [![CI](https://github.com/Hark0616/stm32-industrial-actuator-fw/actions/workflows/ci.yml/badge.svg)](https://github.com/Hark0616/stm32-industrial-actuator-fw/actions/workflows/ci.yml) |
+| [**iiot-edge-protocol-monitor**](https://github.com/Hark0616/iiot-edge-protocol-monitor) | Multi-PLC Modbus-to-MQTT edge gateway (SQLite store-and-forward) & pure-Python Modbus TCP PCAP diagnostic analyzer | `Python`, `MQTT`, `Modbus TCP`, `PCAP`, `SQLite`, `Docker` | [![CI](https://github.com/Hark0616/iiot-edge-protocol-monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/Hark0616/iiot-edge-protocol-monitor/actions/workflows/ci.yml) |
 
-# Softwares, IDE's, OS's
+---
 
-<img src="https://img.shields.io/badge/-VSCode-brightgreen"> | <img src="https://img.shields.io/badge/-Android%20Studio-green"> | <img src="https://img.shields.io/badge/-Unity-yellow"> |
+## Core Engineering Stack
 
-<img src="https://img.shields.io/badge/-Windows-blue"> | <img src="https://img.shields.io/badge/-MacOS-lightgrey">
+* **Industrial Protocols & Diagnostics:** `Modbus RTU/TCP` · `PROFIBUS DP-V0 (GSD)` · `EtherNet/IP` · `MQTT` · `RS-485 / UART` · `Wireshark / PCAP`
+* **HIL & Test Automation:** `Python` · `PyModbus` · `pytest` · `SQLite` · `Linux / Raspberry Pi` · `GitHub Actions`
+* **Embedded Systems & Bring-Up:** `STM32 (ARM Cortex-M)` · `Embedded C / C++` · `Bare-metal / HAL` · `Altium Designer` · `ST-LINK / SWD`
+* **Industrial Automation (PLC / SCADA):** `Rockwell Studio 5000` · `Schneider Modicon (M580 / TM221)` · `AVEVA Edge` · `Vijeo Designer` · `FAT/SAT`
 
-# Languages
+---
 
-<img src="https://img.shields.io/badge/-Spanish-blue"> | <img src="https://img.shields.io/badge/-English-red">
+## Connect
 
-# Contact me
-   
-<a href="https://www.linkedin.com/in/huber-fuentes/" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384062.png" height="45" width="45"></a> | <a href="https://www.instagram.com/hub_i6/" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" height="45" width="45"></a>
+* **LinkedIn:** [linkedin.com/in/huber-fuentes](https://www.linkedin.com/in/huber-fuentes/)
+* **Email:** `huber0616@gmail.com`
